@@ -243,3 +243,5 @@ if (inputData) {
         e.target.value = valor;
     });
 }
+
+// revisado por Isabelle
